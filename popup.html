@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URL Extractor Pro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h2>URL Extractor Pro</h2>
+  <p class="subtitle">Scan the current page for links, assets, embeds, forms, and metadata URLs.</p>
+
+  <button id="extractBtn" class="btn primary" type="button">Extract URLs</button>
+
+  <div class="filter-section">
+    <label><input type="checkbox" id="internalOnly"> Internal URLs only</label>
+    <label><input type="checkbox" id="sameSiteOnly"> Same site / subdomains</label>
+    <label><input type="checkbox" id="externalOnly"> External URLs only</label>
+    <label><input type="checkbox" id="filesOnly"> File types (pdf, doc, image)</label>
+  </div>
+
+  <p id="status" class="status info" role="status" aria-live="polite">Ready to scan the current tab.</p>
+  <p id="resultMeta" class="result-meta">No URLs extracted yet.</p>
+  <div id="summary" class="summary" aria-live="polite"></div>
+
+  <label class="section-label" for="output">Unique URL preview</label>
+  <textarea id="output" placeholder="Unique URLs will appear here..." readonly></textarea>
+
+  <div class="actions">
+    <button class="btn" id="copyBtn" type="button" disabled>Copy URLs</button>
+    <button class="btn" id="downloadCsv" type="button" disabled>CSV Report</button>
+    <button class="btn" id="downloadJson" type="button" disabled>JSON Report</button>
+  </div>
+
+  <script src="utils.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
